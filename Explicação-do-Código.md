@@ -30,6 +30,7 @@
 <img width="524" height="706" alt="image" src="https://github.com/user-attachments/assets/96959c1b-9b06-403c-a4a3-bd2c984f727f" />
 <p>Aqui temos os métodos de sessão que manipulam as sessões http para futuramente utilizarmos em outras partes do código.</p>
 
+------
 
 ### Controllers:
 
@@ -40,6 +41,7 @@
 <img width="905" height="631" alt="image" src="https://github.com/user-attachments/assets/03fc05f4-1eb0-4496-8b49-d48e4c10cc0f" />
 <p> aqui temos a aplicação pratica de um controller com as views de login que tem um form que faz o login do cliente por meio do método da interface _loginrepository que foi instanciada no construtor no inicio do controller e com isso temos a verificação de que se o cliente foi encontrado no banco de dados do sistema, caso positivo o usuário entra caso contrario retorna um erro de senha ou email inválidos. caso o usuário seja logado terá um filtro de acesso que vai verificar se ele foi realmente logado para que ele possa acessar o painel cliente aonde terá algumas funcionalidades como o gerenciamento da própria conta e dos próprios pedidos, no qual os dados são redirecionados por meio de viewbags que carregam informações sobre o cliente logado.</p>
 
+------
 
 ### Models: 
 <img width="450" height="241" alt="image" src="https://github.com/user-attachments/assets/91c4fe4b-daa0-40a6-b70b-cdf3478f4c31" />
@@ -48,6 +50,7 @@
 #### Exemplo Visual:
 <img width="767" height="517" alt="image" src="https://github.com/user-attachments/assets/9bf3102e-d068-4e92-9e1b-4e0f95797ab6" />
 
+------
 
 ### Interfaces
 
@@ -57,6 +60,8 @@
 <img width="532" height="328" alt="image" src="https://github.com/user-attachments/assets/133daa90-85a7-4caf-a6b7-f907ac52f7f9" />
 <p>Aqui temos uma interface do repositório Cliente repositório aonde ele define o escopo de métodos crud do cliente e seus retornos e parâmetros.</p>
 
+
+-------
 
 ### Repositórios
 
@@ -68,6 +73,7 @@
 <p> Aqui temos um método que vai pegar todos os registros de Clientes no banco e vai retornar em uma lista já Seguindo o escopo da classe cliente.</p>
 
 
+------
 
 ### Views:
 <img width="450" height="324" alt="image" src="https://github.com/user-attachments/assets/18a36203-2866-4a32-a99b-3bbdb1283428" />
@@ -78,7 +84,7 @@
 
 <p>Aqui temos um exemplo da pagina de pedidos do cliente aonde basicamente mostra os dados de uma list com o escopo da model Pedido e com isso verifica se a confirmação o pedido está Concluído ou pendente, além da utilização da view bag da comunicação de dados entre a controller e a view para buscar o nome do cliente registrado em cada pedido.</p>
 
-
+-------
 
 ### Gerenciador de Arquivos
 
@@ -92,6 +98,7 @@
 <img width="1044" height="106" alt="image" src="https://github.com/user-attachments/assets/68b7d839-5622-47ed-a6ad-149b3c6929ca" />
 <p>Aqui temos o input do file que vai abrir uma janela para a seleção da imagem, porem para isso é necessário colocar no form do input o method="post" e o enctype="multipart/form-data" para poder funcionar corretamente o nosso mini sistema de upload de imagens.</p>
 
+------
 
 ### wwwroot
 
