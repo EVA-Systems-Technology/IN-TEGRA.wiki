@@ -1,4 +1,4 @@
-#Tecnologias Utilizadas
+# Tecnologias Utilizadas
 
 ## C# e ASP.NET Core MVC
 <p>Eles foram utilizados para desenvolver a lógica do sistema como um todo, sendo o C# a linguagem de programação e o ASP.NET Core MVC o framework que implementa o padrão MVC para construção do nosso sistema</p>
